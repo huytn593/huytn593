@@ -129,7 +129,7 @@
 <use href="#i-gate" x="40" y="280" width="20" height="20" fill="#9d7bff"/>
 <text x="80" y="282" class="strong" fill="#ece6ff">Gate Opener</text>
 <path transform="translate(37 318)" d="M0 3 3 0 6 3 3 6Z" fill="#9d7bff"/><path transform="translate(47 318)" d="M0 3 3 0 6 3 3 6Z" fill="#9d7bff"/><path transform="translate(57 318)" d="M0 3 3 0 6 3 3 6Z" fill="#2a253a"/>
-<text x="80" y="301" class="caption" fill="#ece6ff">21 / 50</text>
+<text x="80" y="301" class="caption" fill="#ece6ff">20 / 50</text>
 <text x="80" y="317" class="code" fill="#a397c7">REPOS THIS YEAR</text>
 </g>
 <g>
@@ -292,5 +292,5 @@
 <text x="80" y="605" class="caption" fill="#ece6ff">7 / 10</text>
 <text x="80" y="621" class="code" fill="#a397c7">QUEST KINDS</text>
 </g>
-<text x="820" y="646" class="code" fill="#a397c7" text-anchor="end">@huytn593 · SYNCED 2026-12-27</text>
+<text x="820" y="646" class="code" fill="#a397c7" text-anchor="end">@huytn593 · SYNCED 2026-12-29</text>
 </svg>
